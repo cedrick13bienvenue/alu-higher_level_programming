@@ -1,0 +1,14 @@
+# alu-higher_level_programming
+
+Python projects of the higher level programming track, from printing a first
+line of text to classes, files and databases. Each project lives in its own
+folder with its own README.
+
+## Projects
+| Folder | Topic |
+| --- | --- |
+| [python-hello_world](./python-hello_world) | Running Python, printing, f-strings, string indexing and slicing |
+
+## Requirements
+- Ubuntu 20.04 LTS, Python 3.8.5
+- Python code follows `pycodestyle` 2.7
