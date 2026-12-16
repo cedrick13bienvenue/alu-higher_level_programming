@@ -9,6 +9,7 @@ folder with its own README.
 | --- | --- |
 | [python-hello_world](./python-hello_world) | Running Python, printing, f-strings, string indexing and slicing |
 | [python-if_else_loops_functions](./python-if_else_loops_functions) | Conditions, `for` loops, `range`, string formatting, and first functions |
+| [python-import_modules](./python-import_modules) | Importing functions and variables, `dir()`, `__main__`, and command line arguments |
 
 ## Requirements
 - Ubuntu 20.04 LTS, Python 3.8.5
