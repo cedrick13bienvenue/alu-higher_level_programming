@@ -11,6 +11,7 @@ folder with its own README.
 | [python-if_else_loops_functions](./python-if_else_loops_functions) | Conditions, `for` loops, `range`, string formatting, and first functions |
 | [python-import_modules](./python-import_modules) | Importing functions and variables, `dir()`, `__main__`, and command line arguments |
 | [python-data_structures](./python-data_structures) | Lists, tuples, list comprehensions, `del`, and sequence unpacking |
+| [python-exceptions](./python-exceptions) | Catching exceptions with `try`, `except` and `finally`, and raising them |
 | [python-object_relational_mapping](./python-object_relational_mapping) | MySQL from Python with MySQLdb, then with the SQLAlchemy ORM |
 
 ## Requirements
