@@ -1,0 +1,76 @@
+#!/usr/bin/python3
+"""Defines a Square class with a size and a position."""
+
+
+class Square:
+    """A square with a size and a position used when it is printed."""
+
+    def __init__(self, size=0, position=(0, 0)):
+        """Initialize the square.
+
+        Args:
+            size (int): The length of one side of the square.
+            position (tuple): The (x, y) offset of the printed square.
+        """
+        self.size = size
+        self.position = position
+
+    @property
+    def size(self):
+        """Get the length of one side of the square."""
+        return self.__size
+
+    @size.setter
+    def size(self, value):
+        """Set the length of one side of the square.
+
+        Args:
+            value (int): The new length of one side.
+
+        Raises:
+            TypeError: If value is not an integer.
+            ValueError: If value is less than 0.
+        """
+        if not isinstance(value, int):
+            raise TypeError("size must be an integer")
+        if value < 0:
+            raise ValueError("size must be >= 0")
+        self.__size = value
+
+    @property
+    def position(self):
+        """Get the (x, y) offset of the printed square."""
+        return self.__position
+
+    @position.setter
+    def position(self, value):
+        """Set the (x, y) offset of the printed square.
+
+        Args:
+            value (tuple): A tuple of 2 positive integers.
+
+        Raises:
+            TypeError: If value is not a tuple of 2 positive integers.
+        """
+        if not isinstance(value, tuple) or len(value) != 2 or \
+                not all(isinstance(n, int) and n >= 0 for n in value):
+            raise TypeError("position must be a tuple of 2 positive integers")
+        self.__position = value
+
+    def area(self):
+        """Return the area of the square."""
+        return self.__size ** 2
+
+    def my_print(self):
+        """Print the square with #, moved by position.
+
+        An empty line is printed if size is 0. position[1] empty lines come
+        first, then each row starts with position[0] spaces.
+        """
+        if self.__size == 0:
+            print("")
+            return
+        for _ in range(self.__position[1]):
+            print("")
+        for _ in range(self.__size):
+            print(" " * self.__position[0] + "#" * self.__size)
