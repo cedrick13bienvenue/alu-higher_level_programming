@@ -13,6 +13,7 @@ folder with its own README.
 | [python-data_structures](./python-data_structures) | Lists, tuples, list comprehensions, `del`, and sequence unpacking |
 | [python-exceptions](./python-exceptions) | Catching exceptions with `try`, `except` and `finally`, and raising them |
 | [python-classes](./python-classes) | First classes: private attributes, properties with validation, and methods |
+| [python-more_classes](./python-more_classes) | `__str__`, `__repr__`, `__del__`, class attributes, static and class methods, and N queens |
 | [python-object_relational_mapping](./python-object_relational_mapping) | MySQL from Python with MySQLdb, then with the SQLAlchemy ORM |
 
 ## Requirements
