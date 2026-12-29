@@ -1,0 +1,69 @@
+The ``1-my_list`` module
+========================
+
+Using ``MyList``
+----------------
+
+Import the class:
+
+    >>> MyList = __import__('1-my_list').MyList
+
+MyList is a subclass of list:
+
+    >>> issubclass(MyList, list)
+    True
+    >>> my_list = MyList()
+    >>> isinstance(my_list, list)
+    True
+
+An empty list prints as an empty list:
+
+    >>> my_list.print_sorted()
+    []
+
+print_sorted prints the list in ascending order without changing it:
+
+    >>> my_list.append(1)
+    >>> my_list.append(4)
+    >>> my_list.append(2)
+    >>> my_list.append(3)
+    >>> my_list.append(5)
+    >>> print(my_list)
+    [1, 4, 2, 3, 5]
+    >>> my_list.print_sorted()
+    [1, 2, 3, 4, 5]
+    >>> print(my_list)
+    [1, 4, 2, 3, 5]
+
+Negative numbers and duplicates:
+
+    >>> my_list = MyList([3, -1, 0, -7, 3])
+    >>> my_list.print_sorted()
+    [-7, -1, 0, 3, 3]
+    >>> my_list
+    [3, -1, 0, -7, 3]
+
+A list with one element, and a list already sorted:
+
+    >>> MyList([42]).print_sorted()
+    [42]
+    >>> MyList([1, 2, 3]).print_sorted()
+    [1, 2, 3]
+
+A list in reverse order:
+
+    >>> MyList([5, 4, 3, 2, 1]).print_sorted()
+    [1, 2, 3, 4, 5]
+
+print_sorted returns None:
+
+    >>> MyList([2, 1]).print_sorted() is None
+    [1, 2]
+    True
+
+print_sorted takes no argument:
+
+    >>> MyList([2, 1]).print_sorted(1)
+    Traceback (most recent call last):
+    ...
+    TypeError: print_sorted() takes 1 positional argument but 2 were given
