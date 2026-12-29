@@ -1,0 +1,90 @@
+The ``7-base_geometry`` module
+==============================
+
+Using ``BaseGeometry``
+----------------------
+
+Import the class:
+
+    >>> BaseGeometry = __import__('7-base_geometry').BaseGeometry
+    >>> bg = BaseGeometry()
+
+area is not implemented:
+
+    >>> bg.area()
+    Traceback (most recent call last):
+    ...
+    Exception: area() is not implemented
+
+integer_validator accepts integers greater than 0 and returns None:
+
+    >>> bg.integer_validator("my_int", 12)
+    >>> bg.integer_validator("width", 89)
+    >>> bg.integer_validator("one", 1) is None
+    True
+
+A value that is not an integer raises a TypeError:
+
+    >>> bg.integer_validator("name", "John")
+    Traceback (most recent call last):
+    ...
+    TypeError: name must be an integer
+
+    >>> bg.integer_validator("float", 3.5)
+    Traceback (most recent call last):
+    ...
+    TypeError: float must be an integer
+
+    >>> bg.integer_validator("bool", True)
+    Traceback (most recent call last):
+    ...
+    TypeError: bool must be an integer
+
+    >>> bg.integer_validator("none", None)
+    Traceback (most recent call last):
+    ...
+    TypeError: none must be an integer
+
+    >>> bg.integer_validator("tuple", (4,))
+    Traceback (most recent call last):
+    ...
+    TypeError: tuple must be an integer
+
+    >>> bg.integer_validator("list", [3])
+    Traceback (most recent call last):
+    ...
+    TypeError: list must be an integer
+
+    >>> bg.integer_validator("dict", {"a": 3})
+    Traceback (most recent call last):
+    ...
+    TypeError: dict must be an integer
+
+    >>> bg.integer_validator("inf", float('inf'))
+    Traceback (most recent call last):
+    ...
+    TypeError: inf must be an integer
+
+A value less than or equal to 0 raises a ValueError:
+
+    >>> bg.integer_validator("age", 0)
+    Traceback (most recent call last):
+    ...
+    ValueError: age must be greater than 0
+
+    >>> bg.integer_validator("distance", -4)
+    Traceback (most recent call last):
+    ...
+    ValueError: distance must be greater than 0
+
+Missing arguments:
+
+    >>> bg.integer_validator("age")
+    Traceback (most recent call last):
+    ...
+    TypeError: integer_validator() missing 1 required positional argument: 'value'
+
+    >>> bg.integer_validator()
+    Traceback (most recent call last):
+    ...
+    TypeError: integer_validator() missing 2 required positional arguments: 'name' and 'value'
