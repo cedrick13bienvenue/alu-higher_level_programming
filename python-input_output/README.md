@@ -21,3 +21,29 @@ files, loading them back, and giving a class its own JSON representation.
 | `10-student.py` | `Student.to_json(attrs=None)`: only the attributes named in `attrs`, if it is a list of strings |
 | `11-student.py` | `Student.reload_from_json(json)`: replaces the attributes with those in a dictionary |
 | `12-pascal_triangle.py` | `pascal_triangle(n)`: returns Pascal's triangle of `n` rows as a list of lists |
+
+## Usage
+```
+$ ./7-add_item.py
+$ cat add_item.json ; echo ""
+[]
+$ ./7-add_item.py Best School
+$ ./7-add_item.py 89 Python C
+$ cat add_item.json ; echo ""
+["Best", "School", "89", "Python", "C"]
+```
+
+```
+$ cat 12-main.py
+#!/usr/bin/python3
+pascal_triangle = __import__('12-pascal_triangle').pascal_triangle
+
+for row in pascal_triangle(5):
+    print("[{}]".format(",".join([str(x) for x in row])))
+$ ./12-main.py
+[1]
+[1,1]
+[1,2,1]
+[1,3,3,1]
+[1,4,6,4,1]
+```
