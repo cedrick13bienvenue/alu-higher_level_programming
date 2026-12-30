@@ -47,3 +47,14 @@ $ ./12-main.py
 [1,3,3,1]
 [1,4,6,4,1]
 ```
+
+## Serialization round trip
+`Student.to_json()` turns a student into a dictionary, `save_to_json_file`
+writes it to disk, `load_from_json_file` reads it back, and
+`reload_from_json` puts the values back into a `Student`, so no information
+is lost on the way.
+
+## Requirements
+- Ubuntu 20.04 LTS, Python 3.8.5
+- Code follows `pycodestyle` 2.7
+- Every module, class and function has a docstring
