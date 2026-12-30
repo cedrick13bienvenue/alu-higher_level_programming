@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Defines a Student class that has a name and an age."""
+"""Defines a Student class that can describe itself as a dictionary."""
 
 
 class Student:
@@ -16,3 +16,7 @@ class Student:
         self.first_name = first_name
         self.last_name = last_name
         self.age = age
+
+    def to_json(self):
+        """Return the dictionary of attributes of the student."""
+        return self.__dict__
