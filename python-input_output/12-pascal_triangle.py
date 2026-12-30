@@ -3,11 +3,14 @@
 
 
 def pascal_triangle(n):
-    """Return n rows of 1s, the edges of Pascal's triangle.
+    """Return Pascal's triangle of n rows as a list of lists of ints.
 
     An empty list is returned if n is 0 or less.
     """
     triangle = []
     for i in range(n):
-        triangle.append([1] * (i + 1))
+        row = [1] * (i + 1)
+        for j in range(1, i):
+            row[j] = triangle[i - 1][j - 1] + triangle[i - 1][j]
+        triangle.append(row)
     return triangle
