@@ -16,6 +16,7 @@ folder with its own README.
 | [python-more_classes](./python-more_classes) | `__str__`, `__repr__`, `__del__`, class attributes, static and class methods, and N queens |
 | [python-everything_is_object](./python-everything_is_object) | `id()` and `type()`, `==` versus `is`, aliases, mutable and immutable objects |
 | [python-inheritance](./python-inheritance) | Subclasses, `isinstance` and `issubclass`, `super()`, and overriding methods |
+| [python-input_output](./python-input_output) | Reading and writing files with `with`, and JSON serialization of objects |
 | [python-object_relational_mapping](./python-object_relational_mapping) | MySQL from Python with MySQLdb, then with the SQLAlchemy ORM |
 
 ## Requirements
