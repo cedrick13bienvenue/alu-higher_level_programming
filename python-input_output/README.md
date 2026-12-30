@@ -1,0 +1,23 @@
+# Python - Input/Output
+
+## Description
+Reading and writing files in Python with the `with` statement, and moving
+data between Python objects and JSON: serializing objects to strings and
+files, loading them back, and giving a class its own JSON representation.
+
+## Files
+| File | Description |
+| --- | --- |
+| `0-read_file.py` | `read_file(filename="")`: prints the content of a UTF-8 text file |
+| `1-write_file.py` | `write_file(filename="", text="")`: writes text to a file, replacing its content, and returns the number of characters written |
+| `2-append_write.py` | `append_write(filename="", text="")`: appends text to a file, creating it if needed, and returns the number of characters added |
+| `3-to_json_string.py` | `to_json_string(my_obj)`: returns the JSON string of an object |
+| `4-from_json_string.py` | `from_json_string(my_str)`: returns the object a JSON string represents |
+| `5-save_to_json_file.py` | `save_to_json_file(my_obj, filename)`: writes an object to a file as JSON |
+| `6-load_from_json_file.py` | `load_from_json_file(filename)`: returns the object stored in a JSON file |
+| `7-add_item.py` | Adds its command line arguments to the list saved in `add_item.json` |
+| `8-class_to_json.py` | `class_to_json(obj)`: returns the attribute dictionary of an object, ready for JSON |
+| `9-student.py` | `Student` with `to_json()` |
+| `10-student.py` | `Student.to_json(attrs=None)`: only the attributes named in `attrs`, if it is a list of strings |
+| `11-student.py` | `Student.reload_from_json(json)`: replaces the attributes with those in a dictionary |
+| `12-pascal_triangle.py` | `pascal_triangle(n)`: returns Pascal's triangle of `n` rows as a list of lists |
