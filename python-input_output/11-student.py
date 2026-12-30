@@ -28,3 +28,12 @@ class Student:
                 all(isinstance(name, str) for name in attrs):
             return {k: v for k, v in self.__dict__.items() if k in attrs}
         return self.__dict__
+
+    def reload_from_json(self, json):
+        """Replace the attributes of the student with those in json.
+
+        Args:
+            json (dict): Attribute names mapped to their new values.
+        """
+        for key, value in json.items():
+            setattr(self, key, value)
