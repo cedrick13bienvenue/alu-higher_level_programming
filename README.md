@@ -18,6 +18,7 @@ folder with its own README.
 | [python-inheritance](./python-inheritance) | Subclasses, `isinstance` and `issubclass`, `super()`, and overriding methods |
 | [python-input_output](./python-input_output) | Reading and writing files with `with`, and JSON serialization of objects |
 | [SQL_introduction](./SQL_introduction) | MySQL databases and tables, `INSERT`, `UPDATE`, `DELETE`, and `SELECT` with `GROUP BY` and `AVG` |
+| [SQL_more_queries](./SQL_more_queries) | Users and privileges, constraints, subqueries, `JOIN` and `LEFT JOIN` |
 | [python-object_relational_mapping](./python-object_relational_mapping) | MySQL from Python with MySQLdb, then with the SQLAlchemy ORM |
 
 ## Requirements
